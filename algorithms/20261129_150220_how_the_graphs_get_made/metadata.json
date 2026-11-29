@@ -1,0 +1,12 @@
+{
+  "topic": "How the Graphs Get Made",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-11-29T15:02:20.092899+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

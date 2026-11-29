@@ -1,0 +1,12 @@
+{
+  "topic": "AT Protocol Spaces: A Field Guide",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-11-29T11:02:17.545733+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "topic": "Dijkstra Shortest Path with Fibonacci Heap Priority Queue",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-11-30T05:02:30.609410+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

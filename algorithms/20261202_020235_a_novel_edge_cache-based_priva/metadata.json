@@ -1,0 +1,12 @@
+{
+  "topic": "A Novel Edge Cache-Based Private Set Intersection Protocol via Lightweight Oblivious PRF",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-02T02:02:35.853604+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

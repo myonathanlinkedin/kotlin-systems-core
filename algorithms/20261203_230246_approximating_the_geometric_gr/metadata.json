@@ -1,0 +1,12 @@
+{
+  "topic": "Approximating the Geometric Graph Distance",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-03T23:02:46.381580+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

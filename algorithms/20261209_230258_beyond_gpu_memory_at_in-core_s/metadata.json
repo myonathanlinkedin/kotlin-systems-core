@@ -1,0 +1,13 @@
+{
+  "topic": "Beyond GPU memory at in-core speed: streaming PDE solvers from near-node flash",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-09T23:02:58.183859+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

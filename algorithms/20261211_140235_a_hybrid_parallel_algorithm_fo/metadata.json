@@ -1,0 +1,12 @@
+{
+  "topic": "A hybrid parallel algorithm for large sparse linear systems",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-11T14:02:35.361990+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

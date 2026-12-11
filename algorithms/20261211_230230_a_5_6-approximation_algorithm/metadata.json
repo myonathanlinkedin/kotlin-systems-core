@@ -1,0 +1,13 @@
+{
+  "topic": "A 5/6-Approximation Algorithm for General Weighted MAX-SAT",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-11T23:02:30.405470+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

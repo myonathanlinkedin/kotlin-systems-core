@@ -1,0 +1,13 @@
+{
+  "topic": "Compiler-level DMA-aware multi-objective dynamic SPM allocation",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-12T02:02:21.765433+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

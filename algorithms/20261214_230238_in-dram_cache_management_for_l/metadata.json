@@ -1,0 +1,13 @@
+{
+  "topic": "In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-14T23:02:38.384992+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

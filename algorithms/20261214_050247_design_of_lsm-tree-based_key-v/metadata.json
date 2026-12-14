@@ -1,0 +1,13 @@
+{
+  "topic": "Design of LSM-tree-based Key-value SSDs with Bounded Tails",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-14T05:02:47.005213+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

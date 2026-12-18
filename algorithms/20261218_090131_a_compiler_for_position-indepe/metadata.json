@@ -1,0 +1,12 @@
+{
+  "topic": "A Compiler for Position-independent KV Cache Reuse",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-18T09:01:31.658600+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

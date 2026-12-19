@@ -1,0 +1,12 @@
+{
+  "topic": "FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-19T08:02:52.788333+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

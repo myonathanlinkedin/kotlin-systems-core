@@ -1,0 +1,12 @@
+{
+  "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-20T05:02:30.869726+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "core.kt",
+    "main.kt"
+  ]
+}

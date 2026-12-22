@@ -1,0 +1,13 @@
+{
+  "topic": "Better reporting of interventions: template for intervention description and replication",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-22T01:01:28.411709+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "topic": "Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation",
+  "language": "Kotlin",
+  "extension": ".kt",
+  "category": "kotlin",
+  "timestamp_utc": "2026-12-22T02:03:14.098551+00:00",
+  "source_file": "main.kt",
+  "files": [
+    "types.kt",
+    "engine.kt",
+    "main.kt"
+  ]
+}
